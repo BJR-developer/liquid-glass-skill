@@ -1,0 +1,11 @@
+{
+  "name": "liquid-glass-skill",
+  "owner": { "name": "BJR-developer" },
+  "plugins": [
+    {
+      "name": "liquid-glass",
+      "source": "./",
+      "description": "Build liquid glass web UI with the Liquid Glass library by millkivey."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "liquid-glass",
+  "description": "Teaches Claude to build liquid glass web UI with the MIT-licensed Liquid Glass library by millkivey (data-glass attributes, HTML, npm, React, Vue).",
+  "version": "1.0.0",
+  "author": { "name": "BJR-developer" },
+  "homepage": "https://github.com/BJR-developer/liquid-glass-skill",
+  "repository": "https://github.com/BJR-developer/liquid-glass-skill",
+  "license": "MIT",
+  "keywords": ["liquid-glass", "glassmorphism", "css", "ui", "skill"]
+}

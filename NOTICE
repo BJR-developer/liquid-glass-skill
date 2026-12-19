@@ -1,0 +1,15 @@
+liquid-glass-skill - a Claude Code skill for the Liquid Glass web library.
+
+The skill documents, and quotes usage examples from the README of:
+
+  Liquid Glass for websites
+  https://github.com/millkivey/liquid-glass  ·  https://duskyr.com/glass/
+  Copyright (c) 2026 millkivey
+  MIT License
+
+The library's loupe drop is made after AndroidLiquidGlass by Kyant
+(https://github.com/Kyant0/AndroidLiquidGlass, Apache License 2.0).
+The upstream NOTICE is kept unchanged in NOTICE.upstream.
+
+No code of the library is included in this repository.
+Not affiliated with millkivey, Duskyr or Apple. The Duskyr name and logo are not included.
